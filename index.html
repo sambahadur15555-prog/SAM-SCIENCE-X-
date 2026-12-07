@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#050c0f">
+<title>SAM SCIENCE LAB X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot" class="boot">
+  <div class="boot-mark">S<span>X</span></div>
+  <div class="boot-title">SAM SCIENCE LAB X</div>
+  <div class="boot-line">INITIALIZING SCIENCE SYSTEM...</div>
+  <div class="progress"><i></i></div>
+  <button id="enter" class="primary">ENTER LAB</button>
+  <small>CLASS XI • SCIENCE DIVISION</small>
+</div>
+<header>
+  <button class="menu" onclick="showPage('home')">☰</button>
+  <div><b>SAM SCIENCE <em>LAB X</em></b><small>CLASS XI // LEARNING TERMINAL</small></div>
+  <span id="status" class="status">● OFFLINE READY</span>
+</header>
+<main>
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="eyebrow">WELCOME BACK, SCIENTIST</div>
+    <h1>LEARN. EXPLORE.<br><span>UNDERSTAND.</span></h1>
+    <p>Your Class XI science command centre.</p>
+    <div class="hero-actions">
+      <button class="primary" onclick="showPage('subjects')">OPEN SUBJECTS</button>
+      <button class="ghost" onclick="showPage('exam')">EXAM CENTRE</button>
+    </div>
+  </div>
+  <div class="section-head"><h2>ACADEMIC MODULES</h2><small>CLASS XI ONLY</small></div>
+  <div id="subjectGrid" class="grid"></div>
+  <div class="section-head"><h2>QUICK ACCESS</h2></div>
+  <div class="quick-grid">
+    <button onclick="showPage('library')">▤ <span>MY LIBRARY</span></button>
+    <button onclick="showPage('exam')">⌁ <span>QUIZ CENTRE</span></button>
+    <button onclick="openChatGPT()">◉ <span>ASK CHATGPT</span></button>
+    <button onclick="openYouTube()">▷ <span>YOUTUBE</span></button>
+  </div>
+  <div class="notice">OFFLINE MODE: Saved lessons, notes and quizzes work without internet. Online services require a connection.</div>
+</section>
+
+<section id="subjects" class="page">
+  <button class="back" onclick="showPage('home')">← DASHBOARD</button>
+  <h1>SUBJECT DATABASE</h1><p class="muted">Select a subject to explore its chapters.</p>
+  <div id="allSubjects" class="subject-list"></div>
+</section>
+
+<section id="chapterPage" class="page">
+  <button class="back" onclick="showPage('subjects')">← SUBJECTS</button>
+  <div id="chapterContent"></div>
+</section>
+
+<section id="lessonPage" class="page">
+  <button class="back" onclick="showPage('chapterPage')">← CHAPTER</button>
+  <div id="lessonContent"></div>
+</section>
+
+<section id="exam" class="page">
+  <button class="back" onclick="showPage('home')">← DASHBOARD</button>
+  <h1>EXAM CENTRE</h1>
+  <p class="muted">Practice MCQ, short-answer and long-answer questions.</p>
+  <div id="examSubjects" class="subject-list"></div>
+  <div id="quizArea"></div>
+</section>
+
+<section id="library" class="page">
+  <button class="back" onclick="showPage('home')">← DASHBOARD</button>
+  <h1>MY LEARNING LIBRARY</h1>
+  <p class="muted">Your saved learning progress on this device.</p>
+  <div id="progressList"></div>
+  <div class="panel"><h3>STUDY TOOLS</h3>
+    <button class="wide" onclick="openChatGPT()">ASK CHATGPT ONLINE ↗</button>
+    <button class="wide" onclick="openYouTube()">OPEN YOUTUBE ↗</button>
+  </div>
+</section>
+</main>
+<nav class="bottom">
+  <button onclick="showPage('home')">⌂<small>HOME</small></button>
+  <button onclick="showPage('subjects')">▦<small>SUBJECTS</small></button>
+  <button onclick="showPage('exam')">⌁<small>EXAM</small></button>
+  <button onclick="showPage('library')">▤<small>LIBRARY</small></button>
+</nav>
+<script src="app.js"></script>
+</body></html>

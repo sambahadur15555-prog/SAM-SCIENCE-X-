@@ -1,0 +1,384 @@
+{
+  "Biology": {
+    "symbol": "🧬",
+    "chapters": [
+      {
+        "title": "The Living World",
+        "topic": "Characteristics and diversity of living organisms",
+        "lesson": "Biology is the scientific study of life. Living organisms show cellular organization, metabolism, growth, reproduction, response to stimuli and adaptation. Biodiversity means the variety of living organisms on Earth.",
+        "terms": [
+          [
+            "Metabolism",
+            "All chemical reactions taking place in an organism (जीवभित्र हुने रासायनिक क्रियाहरू)"
+          ],
+          [
+            "Biodiversity",
+            "Variety of life forms (जैविक विविधता)"
+          ],
+          [
+            "Taxonomy",
+            "Science of identification, naming and classification (वर्गीकरण विज्ञान)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "The basic structural and functional unit of life is:",
+            "o": [
+              "Tissue",
+              "Cell",
+              "Organ",
+              "Organ system"
+            ],
+            "a": 1,
+            "why": "The cell is the smallest unit capable of carrying out life processes."
+          }
+        ]
+      },
+      {
+        "title": "Biological Classification",
+        "topic": "Classification of organisms",
+        "lesson": "Biological classification organizes organisms into groups based on shared characteristics and evolutionary relationships. Scientific naming uses two words: genus and species. This system is called binomial nomenclature.",
+        "terms": [
+          [
+            "Genus",
+            "A group of closely related species (निकट सम्बन्ध भएका प्रजातिको समूह)"
+          ],
+          [
+            "Species",
+            "A basic unit of classification (प्रजाति)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "Binomial nomenclature contains how many main words?",
+            "o": [
+              "One",
+              "Two",
+              "Three",
+              "Four"
+            ],
+            "a": 1,
+            "why": "It uses genus name followed by specific epithet."
+          }
+        ]
+      }
+    ]
+  },
+  "Chemistry": {
+    "symbol": "⚗️",
+    "chapters": [
+      {
+        "title": "Foundation and Basic Concepts",
+        "topic": "Matter, atoms and chemical measurements",
+        "lesson": "Chemistry is the study of matter, its composition, structure, properties and changes. Matter has mass and occupies space. The mole is the SI unit for amount of substance. One mole contains approximately 6.022 × 10²³ elementary entities.",
+        "terms": [
+          [
+            "Matter",
+            "Anything that has mass and occupies space (द्रव्यमान र आयतन भएको पदार्थ)"
+          ],
+          [
+            "Mole",
+            "SI unit of amount of substance (पदार्थको मात्रा नाप्ने एकाइ)"
+          ],
+          [
+            "Atom",
+            "Smallest unit of an element retaining its chemical identity (परमाणु)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "The SI unit of amount of substance is:",
+            "o": [
+              "Kilogram",
+              "Mole",
+              "Metre",
+              "Second"
+            ],
+            "a": 1,
+            "why": "Mole is the SI base unit for amount of substance."
+          }
+        ]
+      },
+      {
+        "title": "Atomic Structure",
+        "topic": "Subatomic particles",
+        "lesson": "Atoms contain a nucleus with protons and neutrons, surrounded by electrons. Protons carry positive charge, electrons negative charge, and neutrons have no electric charge. Atomic number equals the number of protons.",
+        "terms": [
+          [
+            "Atomic number",
+            "Number of protons in the nucleus (परमाणु क्रमाङ्क)"
+          ],
+          [
+            "Isotope",
+            "Atoms of the same element with different neutron numbers (समस्थानिक)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "Which subatomic particle has a negative charge?",
+            "o": [
+              "Proton",
+              "Neutron",
+              "Electron",
+              "Nucleus"
+            ],
+            "a": 2,
+            "why": "Electrons carry a negative electric charge."
+          }
+        ]
+      }
+    ]
+  },
+  "Physics": {
+    "symbol": "⚛️",
+    "chapters": [
+      {
+        "title": "Physical Quantities and Measurement",
+        "topic": "Units, dimensions and measurement",
+        "lesson": "Physics studies matter, energy, motion and interactions. A physical quantity is expressed as a numerical value and a unit. SI is the internationally accepted system of units. Length, mass and time are fundamental quantities.",
+        "terms": [
+          [
+            "Scalar",
+            "Quantity with magnitude only (परिमाण मात्र भएको राशि)"
+          ],
+          [
+            "Vector",
+            "Quantity with magnitude and direction (परिमाण र दिशा भएको राशि)"
+          ],
+          [
+            "SI",
+            "International System of Units (अन्तर्राष्ट्रिय एकाइ प्रणाली)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "Which of the following is a vector quantity?",
+            "o": [
+              "Mass",
+              "Time",
+              "Displacement",
+              "Temperature"
+            ],
+            "a": 2,
+            "why": "Displacement has both magnitude and direction."
+          }
+        ]
+      },
+      {
+        "title": "Vectors",
+        "topic": "Magnitude and direction",
+        "lesson": "A vector is a physical quantity with magnitude and direction. Vectors can be represented by directed line segments. Displacement, velocity, acceleration and force are common vector quantities. Scalars have magnitude only.",
+        "terms": [
+          [
+            "Magnitude",
+            "Size or numerical measure of a quantity (परिमाण)"
+          ],
+          [
+            "Direction",
+            "Orientation of a vector (दिशा)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "Which quantity is scalar?",
+            "o": [
+              "Force",
+              "Velocity",
+              "Acceleration",
+              "Mass"
+            ],
+            "a": 3,
+            "why": "Mass has magnitude only."
+          }
+        ]
+      }
+    ]
+  },
+  "Mathematics": {
+    "symbol": "∑",
+    "chapters": [
+      {
+        "title": "Algebraic Expressions",
+        "topic": "Variables, constants and expressions",
+        "lesson": "An algebraic expression is a combination of variables, constants and mathematical operations. A variable represents a value that may change. A coefficient is the numerical factor multiplying a variable.",
+        "terms": [
+          [
+            "Variable",
+            "A symbol representing a number (चल)"
+          ],
+          [
+            "Coefficient",
+            "Numerical factor of a term (गुणांक)"
+          ],
+          [
+            "Polynomial",
+            "An algebraic expression with non-negative integer powers of variables (बहुपद)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "In 7x, the coefficient of x is:",
+            "o": [
+              "x",
+              "7",
+              "0",
+              "7x"
+            ],
+            "a": 1,
+            "why": "7 is the numerical factor multiplying x."
+          }
+        ]
+      },
+      {
+        "title": "Trigonometry",
+        "topic": "Trigonometric ratios",
+        "lesson": "Trigonometry studies relationships between angles and sides of triangles. In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.",
+        "terms": [
+          [
+            "Hypotenuse",
+            "Longest side of a right triangle (कर्ण)"
+          ],
+          [
+            "Adjacent",
+            "Side next to the angle, excluding hypotenuse (छेउको भुजा)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "sin θ in a right triangle equals:",
+            "o": [
+              "Adjacent/Hypotenuse",
+              "Opposite/Hypotenuse",
+              "Opposite/Adjacent",
+              "Hypotenuse/Opposite"
+            ],
+            "a": 1,
+            "why": "Sine is opposite side divided by hypotenuse."
+          }
+        ]
+      }
+    ]
+  },
+  "English": {
+    "symbol": "文",
+    "chapters": [
+      {
+        "title": "Reading and Comprehension",
+        "topic": "Understanding written texts",
+        "lesson": "Reading comprehension is the ability to understand, interpret and evaluate a written passage. Identify the main idea, supporting details, tone, vocabulary in context and the writer's purpose. Read the question carefully before selecting evidence.",
+        "terms": [
+          [
+            "Inference",
+            "A conclusion based on evidence (संकेतका आधारमा निष्कर्ष)"
+          ],
+          [
+            "Main idea",
+            "The central point of a passage (मुख्य विचार)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "The central point of a passage is its:",
+            "o": [
+              "Footnote",
+              "Main idea",
+              "Punctuation",
+              "Title page"
+            ],
+            "a": 1,
+            "why": "The main idea expresses what the passage is mainly about."
+          }
+        ]
+      },
+      {
+        "title": "Grammar Foundations",
+        "topic": "Parts of speech",
+        "lesson": "Words are classified by their functions. Nouns name people, places or things; verbs express actions or states; adjectives describe nouns; adverbs modify verbs, adjectives or other adverbs.",
+        "terms": [
+          [
+            "Noun",
+            "A naming word (नाम जनाउने शब्द)"
+          ],
+          [
+            "Verb",
+            "A word expressing action or state (क्रिया)"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "Which word is a verb in the sentence 'Birds fly'?",
+            "o": [
+              "Birds",
+              "Fly",
+              "The",
+              "Blue"
+            ],
+            "a": 1,
+            "why": "Fly expresses the action."
+          }
+        ]
+      }
+    ]
+  },
+  "Nepali": {
+    "symbol": "अ",
+    "chapters": [
+      {
+        "title": "भाषा र व्याकरण",
+        "topic": "भाषाको परिचय र प्रयोग",
+        "lesson": "भाषा विचार, भावना र सूचना आदानप्रदान गर्ने माध्यम हो। व्याकरणले भाषालाई शुद्ध, स्पष्ट र व्यवस्थित रूपमा प्रयोग गर्न सहयोग गर्छ। वर्ण, शब्द, पद र वाक्य भाषाका महत्त्वपूर्ण पक्ष हुन्।",
+        "terms": [
+          [
+            "व्याकरण",
+            "भाषालाई शुद्ध रूपमा प्रयोग गर्ने नियमहरूको अध्ययन"
+          ],
+          [
+            "वर्ण",
+            "भाषाको सबैभन्दा सानो ध्वनि एकाइ"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "भाषाको शुद्ध प्रयोगसम्बन्धी नियमहरूको अध्ययनलाई के भनिन्छ?",
+            "o": [
+              "साहित्य",
+              "व्याकरण",
+              "इतिहास",
+              "भूगोल"
+            ],
+            "a": 1,
+            "why": "व्याकरणले भाषाको शुद्ध प्रयोगका नियम बताउँछ।"
+          }
+        ]
+      },
+      {
+        "title": "पठन बोध",
+        "topic": "पाठको अर्थ र भाव बुझ्ने सीप",
+        "lesson": "पठन बोध भनेको पढिएको सामग्रीको अर्थ, मुख्य विचार, उद्देश्य र भाव बुझ्ने क्षमता हो। पाठ पढ्दा मुख्य विषय, सहायक विचार र लेखकको दृष्टिकोण पहिचान गर्नुपर्छ।",
+        "terms": [
+          [
+            "मुख्य भाव",
+            "पाठले व्यक्त गर्न खोजेको केन्द्रीय विचार"
+          ],
+          [
+            "सन्दर्भ",
+            "कुनै शब्द वा भनाइको वरिपरिको प्रसङ्ग"
+          ]
+        ],
+        "quiz": [
+          {
+            "q": "पाठले व्यक्त गर्न खोजेको केन्द्रीय विचारलाई के भनिन्छ?",
+            "o": [
+              "मुख्य भाव",
+              "शीर्षक मात्र",
+              "विराम",
+              "अक्षर"
+            ],
+            "a": 0,
+            "why": "मुख्य भावले पाठको केन्द्रीय सन्देश जनाउँछ।"
+          }
+        ]
+      }
+    ]
+  }
+}
